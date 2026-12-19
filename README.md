@@ -4,13 +4,13 @@
   <p><strong>Podcasts, live radio and your own music. One Android player.</strong></p>
   <p>Free, ad-free and built for offline listening. No Google Play Services required.</p>
 
-  <a href="https://github.com/StellarStoic/woopod-releases/releases"><img src="assets/download.svg" alt="Download Android APK" width="194"></a>
+  <a href="https://github.com/StellarStoic/woopod-releases/releases/latest/download/Woopod.apk"><img src="assets/download.svg" alt="Download Android APK" width="194"></a>
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.woopod%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FStellarStoic%2Fwoopod-releases%22%2C%22author%22%3A%22StellarStoic%22%2C%22name%22%3A%22Woopod%22%7D"><img src="assets/obtainium.png" alt="Get it on Obtainium" width="194"></a>
 
   <p><a href="https://woopod.com/">Explore Woopod</a> · <a href="https://github.com/StellarStoic/woopod-releases/releases">Release notes</a></p>
 </div>
 
-> **Coming soon.** The first public APK is still in preparation. The download button opens the release list.
+[Latest release · 0.31.0](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/latest/download/SHA256SUMS)
 
 ## Take your listening offline
 
@@ -24,7 +24,7 @@ Download an episode before you leave home. Its available chapters, transcript an
 
 ## Install and update
 
-Once the first release is available, open **Download Android APK**, choose the APK under **Assets** and open it on your phone. Install future versions over the existing app to keep your library.
+Tap **Download Android APK** and open the downloaded file on your phone. Install future versions over the existing app to keep your library.
 
 For update checks, use **Get it on Obtainium**. You can also paste this repository address into [Obtainium](https://obtainium.imranr.dev/) under **Add App**.
 
