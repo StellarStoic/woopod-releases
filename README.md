@@ -1,0 +1,37 @@
+<div align="center">
+  <img src="assets/woopod.png" alt="Woopod" width="108">
+  <h1>Woopod</h1>
+  <p><strong>Podcasts, live radio and your own music. One Android player.</strong></p>
+  <p>Free, ad-free and built for offline listening. No Google Play Services required.</p>
+
+  <a href="https://github.com/StellarStoic/woopod-releases/releases"><img src="assets/download.svg" alt="Download Android APK" width="194"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.woopod%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FStellarStoic%2Fwoopod-releases%22%2C%22author%22%3A%22StellarStoic%22%2C%22name%22%3A%22Woopod%22%7D"><img src="assets/obtainium.png" alt="Get it on Obtainium" width="194"></a>
+
+  <p><a href="https://woopod.com/">Explore Woopod</a> · <a href="https://github.com/StellarStoic/woopod-releases/releases">Release notes</a></p>
+</div>
+
+> **Coming soon.** The first public APK is still in preparation. The download button opens the release list.
+
+## Take your listening offline
+
+Download an episode before you leave home. Its available chapters, transcript and show notes come along for the ride. Jump to a chapter, save a thought with a timestamp or highlight a passage to revisit later.
+
+- **Build your library.** Discover shows through Podcast Index, follow an RSS feed or bring your subscriptions over with OPML.
+- **Listen your way.** Tune playback speed, skip silence, adjust the equalizer and arrange controls where your thumb expects them.
+- **Go beyond podcasts.** Save radio stations, schedule a news broadcast or play albums straight from a folder on your phone.
+- **Share a moment.** Send a clip that opens in a browser. Friends can listen without installing the app.
+- **Join in when you want.** Explore Podcasting 2.0 features, comment with Nostr or support creators through Value for Value.
+
+## Install and update
+
+Once the first release is available, open **Download Android APK**, choose the APK under **Assets** and open it on your phone. Install future versions over the existing app to keep your library.
+
+For update checks, use **Get it on Obtainium**. You can also paste this repository address into [Obtainium](https://obtainium.imranr.dev/) under **Add App**.
+
+```text
+https://github.com/StellarStoic/woopod-releases
+```
+
+Android 8.0 or newer · Package `dev.woopod`
+
+This repository hosts Android releases and release notes. The application source is private.
