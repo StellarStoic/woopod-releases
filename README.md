@@ -10,11 +10,11 @@
   <p><a href="https://woopod.com/">Explore Woopod</a> · <a href="https://github.com/StellarStoic/woopod-releases/releases">Release notes</a></p>
 </div>
 
-[Latest release · 0.32.0](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/latest/download/SHA256SUMS)
+[Latest release · 0.32.1](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/latest/download/SHA256SUMS)
 
 ## Take your listening offline
 
-Download an episode before you leave home. Its available chapters, transcript and show notes come along for the ride. Jump to a chapter, save a thought with a timestamp or highlight a passage to revisit later.
+Long-press a Playlist episode and choose **Download episode** before you leave home. Its available chapters, transcript and show notes come along for the ride. Jump to a chapter, save a thought with a timestamp or highlight a passage to revisit later.
 
 - **Build your library.** Discover shows through Podcast Index, follow an RSS feed or bring your subscriptions over with OPML.
 - **Listen your way.** Tune playback speed, skip silence, adjust the equalizer and arrange controls where your thumb expects them.
@@ -25,7 +25,7 @@ Download an episode before you leave home. Its available chapters, transcript an
 
 ## Install and update
 
-Update all devices before restoring new backups. Version 0.31.0 can reject newer alarm settings or menu entries.
+Update all devices before restoring new backups. Version 0.32.0 rejects a saved Playlist menu order containing Download episode. Version 0.31.0 can also reject newer alarm settings or menu entries.
 
 Tap **Download Android APK** and open the downloaded file on your phone. Install future versions over the existing app to keep your library.
 
