@@ -24,6 +24,12 @@ Long-press a Playlist episode and choose **Download episode** before you leave h
 - **Share a moment.** Send a clip that opens in a browser. Friends can listen without installing the app.
 - **Join in when you want.** Explore Podcasting 2.0 features, comment with Nostr or support creators through Value for Value.
 
+## Join the community
+
+Ask a question, share an idea or help another listener in [Woopod Discussions](https://github.com/StellarStoic/woopod-releases/discussions).
+
+Does your music collection use a different name for the album artwork folder? Check the [folder names by language](https://woopod.com/docs/#artwork-folders), then [suggest a missing name](https://github.com/StellarStoic/woopod-releases/discussions/1) or message me on Signal at **nip.44**. Please include your language and the exact folder name.
+
 ## Install and update
 
 Update all devices before restoring new backups. Version 0.32.1 can reject new Discover menu entries. Version 0.32.0 rejects a saved Playlist menu order containing Download episode. Version 0.31.0 can also reject newer alarm settings or menu entries.
