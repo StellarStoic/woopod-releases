@@ -10,16 +10,16 @@
   <p><a href="https://woopod.com/">Explore Woopod</a> · <a href="https://github.com/StellarStoic/woopod-releases/releases">Release notes</a></p>
 </div>
 
-[Latest release · 0.34.0](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/latest/download/SHA256SUMS)
+[Latest release · 0.35.0](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/latest/download/SHA256SUMS)
 
 ## Take your listening offline
 
-Long-press a Playlist episode and choose **Download episode** before you leave home. Its available chapters, transcript and show notes come along for the ride. Jump to a chapter, save a thought with a timestamp or highlight a passage to revisit later.
+Long-press a Playlist episode and choose **Download episode** before you leave home. Its available chapters, transcript and show notes come along for the ride. Check **You → Downloads** for automatic download reports and retry failed transfers. Jump to a chapter, save a thought with a timestamp or highlight a passage to revisit later.
 
 - **Build your library.** Discover shows through Podcast Index, follow an RSS feed or bring your subscriptions over with OPML.
-- **Follow the lyrics.** Play local music with synchronized lyrics, tap a line to seek and enable optional LRCLIB lookup in You → Network.
+- **Follow the lyrics.** Play local music with synchronized lyrics, tap a line to seek and enable optional LRCLIB lookup in You → Network. Highlight a line to save it privately or publish it with a link to LRCLIB.
 - **Listen your way.** Tune playback speed, skip silence, adjust the equalizer and arrange controls where your thumb expects them.
-- **Go beyond podcasts.** Save radio stations, schedule a news broadcast or play albums straight from a folder on your phone.
+- **Go beyond podcasts.** Save radio stations, schedule a news broadcast or play albums straight from a folder on your phone. You can also select Woopod in Android’s **Open with** menu.
 - **Wake up with Woopod.** Choose a favourite station, podcast, Playlist or local audio, with adjustable fade-in and snooze.
 - **Share a moment.** Send a clip that opens in a browser. Friends can listen without installing the app.
 - **Join in when you want.** Explore Podcasting 2.0 features, comment with Nostr or support creators through Value for Value.
@@ -32,7 +32,7 @@ Does your music collection use a different name for the album artwork folder? Ch
 
 ## Install and update
 
-Update all devices before restoring new backups. Version 0.32.1 can reject new Discover menu entries. Version 0.32.0 rejects a saved Playlist menu order containing Download episode. Version 0.31.0 can also reject newer alarm settings or menu entries.
+Update all devices before restoring new backups. Saved lyric drafts require Woopod 0.35.0 or later. Version 0.32.1 can reject new Discover menu entries. Version 0.32.0 rejects a saved Playlist menu order containing Download episode. Version 0.31.0 can also reject newer alarm settings or menu entries.
 
 Tap **Download Android APK** and open the downloaded file on your phone. Install future versions over the existing app to keep your library.
 
