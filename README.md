@@ -10,12 +10,13 @@
   <p><a href="https://woopod.com/">Explore Woopod</a> · <a href="https://github.com/StellarStoic/woopod-releases/releases">Release notes</a></p>
 </div>
 
-[Latest release · 1.1.0](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/tag/v1.1.0)
+[Latest release · 1.2.0](https://github.com/StellarStoic/woopod-releases/releases/latest) · [SHA-256 checksum](https://github.com/StellarStoic/woopod-releases/releases/tag/v1.2.0)
 
 ## Take your listening offline
 
 Long-press a Playlist episode and choose **Download episode** before you leave home. Its available chapters, transcript and show notes come along for the ride. Check **You → Downloads** for automatic download reports and retry failed transfers. Jump to a chapter, save a thought with a timestamp or highlight a passage to revisit later.
 
+- **Explore music and books.** Stream Podcasting 2.0 tracks, build a mini-playlist and support artists. Browse LibriVox audiobooks and download entire books for offline listening.
 - **Record a thought.** Record up to 60 seconds. Optionally share your voice bookmark through your own Blossom server or publish it on Nostr. Enable offline transcription in You → Audio to save a searchable voice bookmark. Choose Whisper Tiny or Base and edit the text before saving.
 - **Listen to your own collection.** Connect Jellyfin, Audiobookshelf or OpenSubsonic, including Navidrome. Set a speed for each audiobook and save voice bookmarks.
 - **Build your library.** Discover shows through Podcast Index, follow an RSS feed or bring your subscriptions over with OPML.
@@ -34,7 +35,7 @@ Does your music collection use a different name for the album artwork folder? Ch
 
 ## Install and update
 
-Update all devices to 1.1.0 before restoring backups with a Blossom server. Woopod 1.0.0 rejects that setting. Woopod 0.37.0 rejects new speech settings. Keep a pre-upgrade backup. Saved lyric drafts require Woopod 0.35.0 or later. Version 0.32.1 can reject new Discover menu entries. Version 0.32.0 rejects a saved Playlist menu order containing Download episode. Version 0.31.0 can also reject newer alarm settings or menu entries.
+Update all devices to 1.2.0 before restoring new backups. Woopod 1.1.0 can reject new Discover settings and menu orders. Woopod 1.0.0 rejects that setting. Woopod 0.37.0 rejects new speech settings. Keep a pre-upgrade backup. Saved lyric drafts require Woopod 0.35.0 or later. Version 0.32.1 can reject new Discover menu entries. Version 0.32.0 rejects a saved Playlist menu order containing Download episode. Version 0.31.0 can also reject newer alarm settings or menu entries.
 
 Tap **Download Android APK** and open the downloaded file on your phone. Install future versions over the existing app to keep your library.
 
